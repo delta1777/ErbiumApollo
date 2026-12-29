@@ -1,0 +1,10 @@
+build/
+out/
+x64/
+.vs/
+*.dll
+*.exe
+*.pdb
+*.log
+*.user
+.env

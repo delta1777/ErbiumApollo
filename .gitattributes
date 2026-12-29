@@ -1,0 +1,5 @@
+*.cmd text eol=crlf
+*.lib binary
+*.png binary
+Erbium/ImGui/** linguist-vendored
+Erbium/libcurl/** linguist-vendored
